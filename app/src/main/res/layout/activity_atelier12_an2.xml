@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".atelier12_an2">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".atelier12_an1">
+
+        <ImageView
+            android:id="@+id/lionnnnn"
+            android:layout_width="200dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="57dp"
+            android:layout_marginBottom="42dp"
+            app:layout_constraintBottom_toTopOf="@+id/s22"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/an5" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="61dp"
+            android:fontFamily="casual"
+            android:text="L’oiseau est un petit animal qui a des plumes, des ailes et un bec. Il peut voler dans le ciel grâce à ses ailes, ce qui le rend très spécial. Il existe beaucoup d’oiseaux différents : certains sont tout petits, comme le moineau, et d’autres sont très grands, comme l’aigle. Les oiseaux construisent des nids pour pondre leurs œufs et protéger leurs petits. Ils mangent des graines, des fruits ou des insectes selon leur espèce. Le matin, on peut souvent les entendre chanter dans les arbres."
+            android:textAlignment="center"
+            android:textColor="#3F51B5"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/s22" />
+
+        <Button
+            android:id="@+id/s22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="39dp"
+            android:text="écouter le chant de l'oiseau"
+            app:layout_constraintBottom_toTopOf="@+id/textView6"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/lionnnnn" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="61dp"
+        android:fontFamily="casual"
+        android:text="Le lion est un grand animal sauvage qu’on appelle souvent « le roi des animaux ». Il vit surtout en Afrique, dans la savane. Le mâle a une grande crinière autour de la tête, comme une grosse chevelure, qui le rend très impressionnant. Les lions vivent en famille, appelée une troupe. Ce sont souvent les lionnes qui chassent pour nourrir tout le groupe. Le lion rugit très fort, et on peut l’entendre à plusieurs kilomètres !"
+        android:textAlignment="center"
+        android:textColor="#3F51B5"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/s11" />
+</androidx.constraintlayout.widget.ConstraintLayout>
